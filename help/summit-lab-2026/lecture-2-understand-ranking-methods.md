@@ -2,9 +2,9 @@
 title: 강의 2 - 등급 방법 이해
 description: AI 최적화 모델 및 규칙 기반 등급 공식을 포함하여 Adobe Journey Optimizer Decisioning에서 사용할 수 있는 다양한 등급 방법에 대해 알아봅니다.
 feature: Decisioning
-role: User
-level: Beginner, Intermediate
-doc-type: Tutorial
+role: Developer, User
+level: Beginner
+doc-type: Feature Video
 duration: 153
 last-substantial-update: '2026-05-22T00:00:00.000Z'
 jira: KT-21384
@@ -36,7 +36,7 @@ level_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
+source-git-commit: 76e8e9b0f67ec3b03a23434484093d47397e1f72
 workflow-type: tm+mt
 source-wordcount: '52'
 ht-degree: 0%
@@ -46,4 +46,4 @@ ht-degree: 0%
 
 규칙 기반 등급 수식 및 AI 최적화 모델을 포함하여 Adobe Journey Optimizer Decisioning에서 사용할 수 있는 다양한 등급 방법에 대해 알아봅니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3491472/?captions=kor&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3491465/?learn=on&enablevpops)

@@ -1,11 +1,11 @@
 ---
 title: 고객 여정 경험
-description: Adobe Journey Optimizer에서 오케스트레이션한 SecurFinancial 데모 사이트(실시간 SMS를 트리거하는 대출 애플리케이션을 통해, 익명 방문자에서 개인화된 제품 오퍼가 있는 등록된 사용자에 이르기까지)에서 엔드 투 엔드 고객 경험을 탐색합니다.
+description: 익명의 방문자에서 개인 맞춤화된 제품 여정 및 대출 신청에 의해 트리거된 SMS에 이르기까지 SecurFinancial 고객 오퍼를 살펴봅니다.
 feature: Journeys, Decisioning
-role: User
-level: Beginner, Intermediate
-doc-type: Technical Video
-duration: 198
+role: Developer, User
+level: Intermediate
+doc-type: Tutorial
+duration: 199
 last-substantial-update: '2026-05-12T00:00:00.000Z'
 jira: KT-21187
 recommendations: noCatalog, noDisplay
@@ -40,9 +40,9 @@ topic_v2:
     internal-label: Customer experience
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
+source-git-commit: 76e8e9b0f67ec3b03a23434484093d47397e1f72
 workflow-type: tm+mt
-source-wordcount: '92'
+source-wordcount: '73'
 ht-degree: 0%
 ---
 
@@ -50,4 +50,4 @@ ht-degree: 0%
 
 Adobe Journey Optimizer에서 오케스트레이션한 실시간 SMS를 트리거하는 대출 애플리케이션을 통해 익명의 방문자에서 개인화된 제품 오퍼가 있는 등록된 사용자에 이르기까지 SecurFinancial 데모 사이트에서 전체적인 고객 경험을 살펴봅니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3490192/?captions=kor&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3489999/?learn=on&enablevpops)
