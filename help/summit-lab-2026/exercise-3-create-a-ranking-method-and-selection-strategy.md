@@ -43,4 +43,4 @@ ht-degree: 0%
 
 개인화된 AI 최적화 모델과 규칙 기반 순위 공식을 만든 다음 오퍼 컬렉션, 자격 규칙 및 순위 방법을 재사용 가능한 선택 전략으로 조합합니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3508717/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3508722/?captions=kor&learn=on&enablevpops)
