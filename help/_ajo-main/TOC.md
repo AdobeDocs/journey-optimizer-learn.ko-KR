@@ -3,10 +3,10 @@ user-guide-title: Journey Optimizer 튜토리얼
 user-guide-breadcrumb: Journey Optimizer Learn
 user-guide-description: 다음은 Journey Optimizer 튜토리얼입니다.
 auto-video-transcripts: true
-source-git-commit: bd7ef4d89a72dcea0cb04a8518bb68bb78980e2c
+source-git-commit: b2e6c25d304a0f2f36e8661134514db8e069af3a
 workflow-type: tm+mt
-source-wordcount: '1601'
-ht-degree: 99%
+source-wordcount: '1651'
+ht-degree: 96%
 ---
 
 # Journey Optimizer 튜토리얼 {#tutorials}
@@ -188,6 +188,7 @@ ht-degree: 99%
     + 외부 트리거 및 상호 작용을 통한 결정 트리거 {#trigger}
       + [양식 제출 시 여정 트리거](https://experienceleague.adobe.com/ko/docs/journey-optimizer-learn/trigger-journey-on-form-submission/introduction){target="_blank"}
       + [실시간 날씨 데이터를 활용한 맞춤형 오퍼 제공](https://experienceleague.adobe.com/ko/docs/journey-optimizer-learn/personalizing-offers-with-real-time-weather-data/introduction){target="_blank"}
+    + [Adobe Journey Optimizer의 웹 경험을 위한 AI 기반 의사 결정(튜토리얼)](https://experienceleague.adobe.com/ko/docs/journey-optimizer-learn/ai-powered-decisioning-for-web-experiences/introduction){target="_blank"}
   + 의사 결정 관리 {#decision-management}
     + [의사 결정 관리 소개](/help/decision-management/introduction-to-decision-management.md)
     + [의사 결정 관리 기능 데모](/help/decision-management/demo-of-decision-management-capabilities.md)
@@ -280,5 +281,6 @@ ht-degree: 99%
   + Summit Labs {#summit-labs}
     + [Adobe Journey Optimizer를 사용하여 개인화된 모바일 모먼트 구축(2024)](https://experienceleague.adobe.com/ko/docs/journey-optimizer-learn/build-personalized-mobile-moments/lab-overview){target="_blank"}
     + [Adobe Journey Optimizer에서 오케스트레이션을 옴니채널 참여로 확장(2025)](https://experienceleague.adobe.com/ko/docs/journey-optimizer-learn/scaling-orchestration-to-omnichannel-engagement/introduction){target="_blank"}
+    + [Adobe Journey Optimizer의 웹 경험을 위한 AI 기반 의사 결정 (2026)](https://experienceleague.adobe.com/ko/docs/journey-optimizer-learn/ai-powered-decisioning-for-web-experiences/introduction){target="_blank"}
 + 라이브 세션 및 심층 조사 {#live-sessions-and-deep-dives}
   + [Experience League 라이브 녹화 영상](/help/_ajo-main/experience-league-live-show-recordings.md)

@@ -1,11 +1,11 @@
 ---
 title: 강의 1 - Experience Decisioning 작동 방식
-description: Adobe Journey Optimizer Decisioning에서 오퍼 풀 및 컬렉션부터 자격 필터링 및 순위, 선택 전략 및 의사 결정 정책에 이르기까지 각 고객에게 가장 관련성이 높은 오퍼를 선택하고 제공하는 방법을 알아봅니다.
+description: Adobe Journey Optimizer Decisioning에서 오퍼 컬렉션, 자격 규칙, 순위 및 선택 전략을 사용하여 관련 오퍼를 제공하는 방법을 알아봅니다.
 feature: Decisioning
-role: User
-level: Beginner, Intermediate
+role: Developer, User
+level: Intermediate
 doc-type: Technical Video
-duration: 499
+duration: 500
 last-substantial-update: '2026-05-12T00:00:00.000Z'
 jira: KT-21188
 index: false
@@ -32,9 +32,9 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
+source-git-commit: 76e8e9b0f67ec3b03a23434484093d47397e1f72
 workflow-type: tm+mt
-source-wordcount: '76'
+source-wordcount: '63'
 ht-degree: 0%
 ---
 
