@@ -28,9 +28,9 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
+source-git-commit: dc29219ecc60b914f89ab5f7f8a67b67dfcd491a
 workflow-type: tm+mt
-source-wordcount: '3810'
+source-wordcount: '3791'
 ht-degree: 35%
 ---
 
@@ -358,7 +358,7 @@ CARDS
 
 ### SMS/MMS/RCS
 
-표준 공급자(Twilio, Synch 또는 Infobip)를 사용하거나 사용자 지정 SMS 공급자를 사용하여 **SMS/MMS/RCS 채널**&#x200B;을 구성합니다.
+표준 공급자(Twilio, Sinch 또는 Infobip)를 사용하거나 사용자 지정 SMS 공급자를 사용하여 **SMS/MMS/RCS 채널**&#x200B;을 구성합니다.
 
 <!--
 CARDS
