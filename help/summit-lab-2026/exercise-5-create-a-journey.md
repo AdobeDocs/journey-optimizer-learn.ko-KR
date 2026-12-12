@@ -36,4 +36,4 @@ ht-degree: 0%
 
 이 연습에서는 SMS 오퍼 게재를 위한 동작 트리거 여정에서 선택 전략을 재사용합니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3509233/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3509239/?captions=kor&learn=on&enablevpops)
