@@ -34,4 +34,4 @@ ht-degree: 100%
 
 적절한 챌린지 유형을 선택하고, 대상자와 일정을 구성하고, 참여 규칙을 정의하고, 진행 상황을 추적하고 보상하는 방식을 제어하여 충성도 챌린지를 설정하는 방법을 알아보세요.
 
->[!VIDEO](https://video.tv.adobe.com/v/3496471/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3496476/?captions=kor&learn=on&enablevpops)

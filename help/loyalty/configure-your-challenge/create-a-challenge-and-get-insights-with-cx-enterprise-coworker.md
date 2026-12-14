@@ -39,4 +39,4 @@ ht-degree: 100%
 
 CX Enterprise Coworker에서 일상 언어로 작성한 프롬프트를 사용하여 충성도 챌린지를 만들고, 구성하고, 시작하세요. 이 비디오에서는 대상자, 보상 및 일정을 설정하고, 여정 설정을 자동화하고, 챌린지 인사이트를 검토하는 방법을 알아보세요.
 
->[!VIDEO](https://video.tv.adobe.com/v/3496528/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3496543/?captions=kor&learn=on&enablevpops)

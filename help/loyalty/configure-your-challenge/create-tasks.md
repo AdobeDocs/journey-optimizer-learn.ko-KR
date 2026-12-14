@@ -34,4 +34,4 @@ ht-degree: 100%
 
 구매, 지출 및 사용자 정의 이벤트 활동을 사용하여 충성도 챌린지의 작업을 만들고 구성하는 방법을 알아보세요. 여기에는 적격성 규칙, 제외 항목 및 재사용 가능한 작업 템플릿이 포함됩니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3496442/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3496447/?captions=kor&learn=on&enablevpops)

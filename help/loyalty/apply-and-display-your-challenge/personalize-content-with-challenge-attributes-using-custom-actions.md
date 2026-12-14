@@ -41,4 +41,4 @@ ht-degree: 100%
 
 사용자 정의 액션으로 챌린지 데이터를 가져오고, 이를 사용하여 각 멤버의 챌린지 진행 상황과 보상에 따라 콘텐츠 카드 및 코드 기반 경험을 동적으로 개인화하는 방법을 알아보세요.
 
->[!VIDEO](https://video.tv.adobe.com/v/3503375/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3503389/?captions=kor&learn=on&enablevpops)

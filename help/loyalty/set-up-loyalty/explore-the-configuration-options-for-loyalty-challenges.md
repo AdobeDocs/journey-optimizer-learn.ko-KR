@@ -32,4 +32,4 @@ ht-degree: 100%
 
 전역 설정, 보고, 보상, 이벤트 매핑, 제품 인벤토리 및 제외 항목 등 충성도 챌린지를 지원하는 구성 옵션을 살펴보세요. 자세한 설정 지침은 보상 공급자와 이벤트 매핑을 각각 다루는 비디오를 시청하세요.
 
->[!VIDEO](https://video.tv.adobe.com/v/3504405/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3504419/?captions=kor&learn=on&enablevpops)

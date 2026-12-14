@@ -34,4 +34,4 @@ ht-degree: 100%
 
 보상 유형을 선택하고, 지급 방법을 정의하고, 주요 마일스톤 달성 시 또는 챌린지 완료 시 참가자에게 보상을 지급하는 방식으로 챌린지 보상을 구성하는 방법을 알아보세요.
 
->[!VIDEO](https://video.tv.adobe.com/v/3496481/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3496486/?captions=kor&learn=on&enablevpops)

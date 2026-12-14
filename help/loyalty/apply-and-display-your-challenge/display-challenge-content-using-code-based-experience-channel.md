@@ -34,4 +34,4 @@ ht-degree: 100%
 
 코드 기반 경험을 사용하여 충성도 챌린지를 홍보하고, 챌린지 진행 상황을 표시하고, HTML 또는 JSON을 사용하여 앱 내에서 개인화된 콘텐츠를 전달하는 방법을 알아보세요.
 
->[!VIDEO](https://video.tv.adobe.com/v/3497465/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3497470/?captions=kor&learn=on&enablevpops)

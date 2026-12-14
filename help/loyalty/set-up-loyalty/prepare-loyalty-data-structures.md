@@ -34,4 +34,4 @@ ht-degree: 100%
 
 Adobe Experience Platform에서 충성도 멤버 데이터와 이벤트 데이터를 수신하는 데 필요한 XDM 스키마와 프로필이 활성화된 데이터 세트를 설정하는 방법을 알아보세요.
 
->[!VIDEO](https://video.tv.adobe.com/v/3504120/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3504143/?captions=kor&learn=on)

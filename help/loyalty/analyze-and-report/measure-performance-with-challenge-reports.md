@@ -34,4 +34,4 @@ ht-degree: 100%
 
 챌린지 보고서와 대시보드를 사용하여 충성도 프로그램의 참여도, 완료율 및 매출을 측정하세요.
 
->[!VIDEO](https://video.tv.adobe.com/v/3497534/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3497564/?captions=kor&learn=on&enablevpops)

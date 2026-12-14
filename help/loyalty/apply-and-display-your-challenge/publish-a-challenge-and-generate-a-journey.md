@@ -37,4 +37,4 @@ ht-degree: 100%
 
 챌린지를 게시하고 여정을 자동으로 생성하는 방법을 알아보세요. 챌린지 커뮤니케이션이 여정 오케스트레이션으로 어떻게 구현되는지 알아보고, 생성된 여정 구조를 검토하고, 추가 조건, 의사 결정 또는 최적화 로직을 사용하여 여정을 사용자 정의하세요.
 
->[!VIDEO](https://video.tv.adobe.com/v/3498577/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3498582/?captions=kor&learn=on&enablevpops)

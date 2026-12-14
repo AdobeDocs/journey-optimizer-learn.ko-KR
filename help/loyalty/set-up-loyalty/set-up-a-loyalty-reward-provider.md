@@ -35,4 +35,4 @@ ht-degree: 100%
 
 Adobe Journey Optimizer에서 외부 보상 시스템을 통해 충성도 보상을 지급할 수 있도록 보상 공급자를 설정하고, 보상 정의를 만들고, 보상 페이로드를 구성하는 방법을 알아보세요.
 
->[!VIDEO](https://video.tv.adobe.com/v/3497346/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3497414/?captions=kor&learn=on&enablevpops)

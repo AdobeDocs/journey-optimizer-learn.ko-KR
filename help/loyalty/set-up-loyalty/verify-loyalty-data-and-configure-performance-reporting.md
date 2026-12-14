@@ -34,4 +34,4 @@ ht-degree: 100%
 
 샘플 충성도 프로필 및 이벤트 데이터를 Adobe Experience Platform으로 전송하고, 해당 데이터가 데이터 세트와 통합 고객 프로필에 표시되는지 확인한 다음, 충성도 성과 설정에서 데이터 세트를 선택하고 KPI의 우선순위를 지정하는 방법을 알아보세요.
 
->[!VIDEO](https://video.tv.adobe.com/v/3504119/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3504125/?captions=kor&learn=on)

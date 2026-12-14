@@ -33,4 +33,4 @@ ht-degree: 100%
 
 Adobe Journey Optimizer를 탐색하고, 네 가지 주요 사용자 역할을 이해하고, 자신의 역할에 맞는 도구와 설정을 찾는 방법을 알아보세요. 첫 번째 사용 사례를 만들기 전에 조직, 샌드박스 및 권한에 따라 작업 영역이 어떻게 구성되는지 알아보세요.
 
->[!VIDEO](https://video.tv.adobe.com/v/3508506?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3508512?captions=kor&learn=on){transcript=true}

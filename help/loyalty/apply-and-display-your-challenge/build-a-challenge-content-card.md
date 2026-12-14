@@ -36,4 +36,4 @@ ht-degree: 100%
 
 사전 제작된 템플릿, 이미지, 버튼 및 앱 구성을 사용하여 앱에서 충성도 챌린지를 홍보하고 참가자의 진행 상황을 표시하는 챌린지 콘텐츠 카드를 만드는 방법을 알아보세요.
 
->[!VIDEO](https://video.tv.adobe.com/v/3496529/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3496534/?captions=kor&learn=on&enablevpops)

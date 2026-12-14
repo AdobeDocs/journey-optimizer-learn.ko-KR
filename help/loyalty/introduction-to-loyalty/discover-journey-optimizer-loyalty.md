@@ -34,4 +34,4 @@ ht-degree: 100%
 
 Adobe Journey Optimizer Loyalty를 사용하여 AI 기반 인사이트, 적응형 게임화 및 통합 고객 프로필을 통해 충성도 데이터를 고객 참여와 충성도 성과를 높이는 개인화된 경험으로 전환하는 방법을 알아보세요.
 
->[!VIDEO](https://video.tv.adobe.com/v/3496441/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3496456/?captions=kor&learn=on&enablevpops)
