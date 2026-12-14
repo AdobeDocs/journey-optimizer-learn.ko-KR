@@ -1,6 +1,6 @@
 ---
-title: Journey Optimizer 충성도 살펴보기
-description: 참여 및 충성도 결과를 도출하는 AI 기반 인사이트, 적응형 gamification 및 통합 고객 프로필을 통해 Adobe Journey Optimizer Loyalty을 사용하여 충성도 데이터를 개인화된 경험으로 변환하는 방법을 알아봅니다.
+title: Journey Optimizer Loyalty 살펴보기
+description: Adobe Journey Optimizer Loyalty를 사용하여 AI 기반 인사이트, 적응형 게임화 및 통합 고객 프로필을 통해 충성도 데이터를 고객 참여와 충성도 성과를 높이는 개인화된 경험으로 전환하는 방법을 알아보세요.
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -25,15 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 70
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '70'
+ht-degree: 100%
 ---
 
+# Journey Optimizer Loyalty 살펴보기
 
-# Journey Optimizer 충성도 살펴보기
+Adobe Journey Optimizer Loyalty를 사용하여 AI 기반 인사이트, 적응형 게임화 및 통합 고객 프로필을 통해 충성도 데이터를 고객 참여와 충성도 성과를 높이는 개인화된 경험으로 전환하는 방법을 알아보세요.
 
-참여 및 충성도 결과를 도출하는 AI 기반 인사이트, 적응형 gamification 및 통합 고객 프로필을 통해 Adobe Journey Optimizer Loyalty을 사용하여 충성도 데이터를 개인화된 경험으로 변환하는 방법을 알아봅니다.
-
->[!VIDEO](https://video.tv.adobe.com/v/3496456/?captions=kor&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3496441/?learn=on&enablevpops)

@@ -1,6 +1,6 @@
 ---
 title: 충성도 데이터 연결 및 매핑
-description: Adobe Experience Platform에서 HTTP API 소스 연결 및 데이터 흐름을 구성한 다음 로열티 프로필 및 이벤트 필드를 데이터 세트에 매핑하는 방법을 알아봅니다.
+description: Adobe Experience Platform에서 HTTP API 소스 연결 및 데이터 흐름을 구성한 다음, 충성도 프로필 및 이벤트 필드를 데이터 세트에 매핑하는 방법을 알아보세요.
 role: Admin, Developer
 level: Beginner
 doc-type: Feature Video
@@ -25,13 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: a07c147cfaeb33372c1626a2c23b54c77c28f637
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '56'
-ht-degree: 0%
+ht-degree: 100%
 ---
 
 # 충성도 데이터 연결 및 매핑
 
-HTTP API 연결 및 데이터 흐름을 만든 다음 수신 충성도 프로필 및 이벤트 필드를 데이터 세트에 매핑하는 방법을 알아봅니다.
+HTTP API 연결 및 데이터 흐름을 만든 다음, 수신되는 충성도 프로필 및 이벤트 필드를 데이터 세트에 매핑하는 방법을 알아보세요.
 
->[!VIDEO](https://video.tv.adobe.com/v/3504134/?captions=kor&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3504118/?learn=on)

@@ -1,6 +1,6 @@
 ---
-title: 충성도 과제 개념 이해
-description: Journey Optimizer Loyalty 이면의 핵심 개념과 어휘를 이해합니다. 충성도 문제를 구성하는 요소(도전, 작업 및 보상)와 각 요소가 어떻게 서로 맞물렸는지 배우므로 다음 모듈에서 하나를 구축하기 전에 필요한 멘탈 모델을 구축합니다.
+title: 충성도 챌린지 개념 이해
+description: Journey Optimizer Loyalty의 핵심 개념과 관련 용어를 이해하세요. 충성도 챌린지를 구성하는 요소인 과제, 작업, 보상과 이러한 요소가 서로 어떻게 연결되는지 알아보고, 다음 모듈에서 과제를 만들기 전에 필요한 개념적 이해를 갖추게 됩니다.
 role: Admin, User
 level: Beginner
 doc-type: Slideshow
@@ -20,14 +20,14 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '90'
-ht-degree: 0%
+ht-degree: 100%
 ---
 
-# 충성도 과제 개념 이해
+# 충성도 챌린지 개념 이해
 
-Journey Optimizer Loyalty 이면의 핵심 개념과 어휘를 이해합니다. 충성도 문제를 구성하는 요소와 조각이 어떻게 서로 결합되는지 배우므로 다음 모듈에서 하나를 구축하기 전에 필요한 멘탈 모델을 구축합니다.
+Journey Optimizer Loyalty의 핵심 개념과 관련 용어를 이해하세요. 충성도 챌린지의 구성 요소와 각 요소가 서로 어떻게 연결되는지 알아보고, 다음 모듈에서 챌린지를 만들기 전에 필요한 개념적 이해를 갖추게 됩니다.
 
 >[!SLIDE](understand-loyalty-challenge-concepts)
 

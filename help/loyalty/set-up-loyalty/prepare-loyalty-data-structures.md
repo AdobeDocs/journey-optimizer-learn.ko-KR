@@ -1,6 +1,6 @@
 ---
 title: 충성도 데이터 구조 준비
-description: Adobe Experience Platform에서 XDM 스키마 및 프로필 활성화 데이터 세트를 만들어 충성도 멤버 프로필 데이터 및 충성도 이벤트 데이터를 수신하는 방법을 알아봅니다.
+description: 충성도 멤버 프로필 데이터와 충성도 이벤트 데이터를 수신하기 위해 Adobe Experience Platform에서 XDM 스키마와 프로필이 활성화된 데이터 세트를 만드는 방법을 알아보세요.
 role: Admin, Developer
 level: Beginner
 doc-type: Feature Video
@@ -25,13 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: a07c147cfaeb33372c1626a2c23b54c77c28f637
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '56'
-ht-degree: 0%
+ht-degree: 100%
 ---
 
 # 충성도 데이터 구조 준비
 
-Adobe Experience Platform에서 충성도 멤버 및 이벤트 데이터를 받는 데 필요한 XDM 스키마 및 프로필 사용 데이터 세트를 설정하는 방법에 대해 알아봅니다.
+Adobe Experience Platform에서 충성도 멤버 데이터와 이벤트 데이터를 수신하는 데 필요한 XDM 스키마와 프로필이 활성화된 데이터 세트를 설정하는 방법을 알아보세요.
 
->[!VIDEO](https://video.tv.adobe.com/v/3504143/?captions=kor&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3504120/?learn=on)

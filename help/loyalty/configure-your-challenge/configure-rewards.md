@@ -1,6 +1,6 @@
 ---
 title: 보상 구성
-description: 주요 이정표 또는 과제 완료 시 보상 유형을 선택하고, 전달 방법을 정의하고, 참여자에게 보상하여 과제 보상을 구성하는 방법에 대해 알아봅니다.
+description: 보상 유형을 선택하고, 지급 방법을 정의하고, 주요 마일스톤 달성 시 또는 챌린지 완료 시 참가자에게 보상을 지급하는 방식으로 챌린지 보상을 구성하는 방법을 알아보세요.
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -25,15 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 50
-ht-degree: 8%
-
+workflow-type: ht
+source-wordcount: '50'
+ht-degree: 100%
 ---
-
 
 # 보상 구성
 
-주요 이정표 또는 과제 완료 시 보상 유형을 선택하고, 전달 방법을 정의하고, 참여자에게 보상하여 과제 보상을 구성하는 방법에 대해 알아봅니다.
+보상 유형을 선택하고, 지급 방법을 정의하고, 주요 마일스톤 달성 시 또는 챌린지 완료 시 참가자에게 보상을 지급하는 방식으로 챌린지 보상을 구성하는 방법을 알아보세요.
 
->[!VIDEO](https://video.tv.adobe.com/v/3496486/?captions=kor&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3496481/?learn=on&enablevpops)

@@ -1,6 +1,6 @@
 ---
-title: 과제 게시 및 여정 생성
-description: 여정을 게시하고 자동으로 게시를 생성하는 방법을 알아봅니다. 과제 커뮤니케이션이 여정 오케스트레이션으로 변환되는 방법을 알아보고, 생성된 여정 구조를 검토하고, 추가 조건, 의사 결정 또는 최적화 논리를 사용하여 이를 사용자 지정합니다.
+title: 챌린지 게시 및 여정 생성
+description: 챌린지를 게시하고 여정을 자동으로 생성하는 방법을 알아보세요. 챌린지 커뮤니케이션이 여정 오케스트레이션으로 어떻게 구현되는지 알아보고, 생성된 여정 구조를 검토하고, 추가 조건, 의사 결정 또는 최적화 로직을 사용하여 여정을 사용자 정의하세요.
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -28,15 +28,13 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 84
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '84'
+ht-degree: 100%
 ---
 
+# 챌린지 게시 및 여정 생성
 
-# 과제 게시 및 여정 생성
+챌린지를 게시하고 여정을 자동으로 생성하는 방법을 알아보세요. 챌린지 커뮤니케이션이 여정 오케스트레이션으로 어떻게 구현되는지 알아보고, 생성된 여정 구조를 검토하고, 추가 조건, 의사 결정 또는 최적화 로직을 사용하여 여정을 사용자 정의하세요.
 
-여정을 게시하고 자동으로 게시를 생성하는 방법을 알아봅니다. 과제 커뮤니케이션이 여정 오케스트레이션으로 변환되는 방법을 알아보고, 생성된 여정 구조를 검토하고, 추가 조건, 의사 결정 또는 최적화 논리를 사용하여 이를 사용자 지정합니다.
-
->[!VIDEO](https://video.tv.adobe.com/v/3498582/?captions=kor&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3498577/?learn=on&enablevpops)

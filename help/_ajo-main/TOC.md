@@ -4,9 +4,9 @@ user-guide-breadcrumb: Journey Optimizer Learn
 user-guide-description: 다음은 Journey Optimizer 튜토리얼입니다.
 auto-video-transcripts: true
 source-git-commit: b2e6c25d304a0f2f36e8661134514db8e069af3a
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '1651'
-ht-degree: 96%
+ht-degree: 100%
 ---
 
 # Journey Optimizer 튜토리얼 {#tutorials}
@@ -277,10 +277,10 @@ ht-degree: 96%
     + [플레이북 인스턴스 만들기 및 게시](https://experienceleague.adobe.com/ko/docs/platform-learn/tutorials/use-case-playbooks/create-and-publish-a-playbook-instance){target="_blank"}
 + 연습, 랩, 과제 {#exercises-and-challenges}
   + [교육 샌드박스 구성](https://experienceleague.adobe.com/ko/docs/journey-optimizer-learn/configure-a-training-sandbox/introduction-and-prerequisites)
-  + {hide-from-toc}[과제target="_blank"](https://experienceleague.adobe.com/ko/docs/journey-optimizer-learn/challenges/introduction-and-prerequisites)
+  + {hide-from-toc}[과제](https://experienceleague.adobe.com/ko/docs/journey-optimizer-learn/challenges/introduction-and-prerequisites){target="_blank"}
   + Summit Labs {#summit-labs}
     + [Adobe Journey Optimizer를 사용하여 개인화된 모바일 모먼트 구축(2024)](https://experienceleague.adobe.com/ko/docs/journey-optimizer-learn/build-personalized-mobile-moments/lab-overview){target="_blank"}
     + [Adobe Journey Optimizer에서 오케스트레이션을 옴니채널 참여로 확장(2025)](https://experienceleague.adobe.com/ko/docs/journey-optimizer-learn/scaling-orchestration-to-omnichannel-engagement/introduction){target="_blank"}
-    + [Adobe Journey Optimizer의 웹 경험을 위한 AI 기반 의사 결정 (2026)](https://experienceleague.adobe.com/ko/docs/journey-optimizer-learn/ai-powered-decisioning-for-web-experiences/introduction){target="_blank"}
-+ 라이브 세션 및 심층 조사 {#live-sessions-and-deep-dives}
+    + [Adobe Journey Optimizer의 웹 경험을 위한 AI 기반 의사 결정(2026)](https://experienceleague.adobe.com/ko/docs/journey-optimizer-learn/ai-powered-decisioning-for-web-experiences/introduction){target="_blank"}
++ 라이브 세션 및 심층 탐구 {#live-sessions-and-deep-dives}
   + [Experience League 라이브 녹화 영상](/help/_ajo-main/experience-league-live-show-recordings.md)

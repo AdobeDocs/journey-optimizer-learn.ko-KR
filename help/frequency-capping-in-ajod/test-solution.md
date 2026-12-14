@@ -1,6 +1,6 @@
 ---
 title: 솔루션 테스트
-description: 노출을 캡처하고 오퍼에서 이벤트를 클릭할 간단한 웹 페이지를 만듭니다.
+description: 오퍼의 노출 및 클릭 이벤트를 캡처할 수 있는 간단한 웹 페이지를 만드세요.
 feature: Decisioning
 role: User
 level: Beginner
@@ -25,17 +25,17 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '241'
-ht-degree: 0%
+ht-degree: 100%
 ---
 # 솔루션 테스트
 
-## 샘플 자산 배포
+## 샘플 에셋 배포
 
-Node.js가 설치되어 있지 않으면 다운로드한 후 [여기에서 설치](https://nodejs.org/)하세요.
+Node.js가 설치되어 있지 않으면 다운로드하고 [여기에서 설치하세요](https://nodejs.org/).
 
-다음을 실행하여 설치 확인:
+다음을 실행하여 설치되었는지 확인하세요.
 
 `node -v`
 
@@ -43,7 +43,7 @@ Node.js가 설치되어 있지 않으면 다운로드한 후 [여기에서 설�
 
 ## 프로젝트 폴더 설정
 
-다음 명령을 사용하여 샘플 앱에 대한 새 디렉터리를 만듭니다.
+다음 명령을 사용하여 샘플 앱을 위한 새 디렉터리를 만드세요.
 
 `mkdir frequency-capping `
 
@@ -59,21 +59,21 @@ Node.js가 설치되어 있지 않으면 다운로드한 후 [여기에서 설�
 
 ## 에셋 파일 복사
 
-* 압축을 풀고 [server.zip](assets/server.zip)의 내용을 `frequency-capping` 폴더에 넣습니다.
-* [public.zip](assets/public.zip)의 콘텐츠를 &#39;빈도 제한&#39; 폴더로 추출하십시오.
+* [server.zip](assets/server.zip)의 압축을 풀고 콘텐츠를 `frequency-capping` 폴더에 넣으세요.
+* [public.zip](assets/public.zip)의 콘텐츠를 &#39;frequency-capping&#39; 폴더에 추출하세요.
 
-## Javascript 파일에서 표면 URL 업데이트
+## JavaScript 파일에서 표면 URL 업데이트
 
-`public\scripts`에 있는 `frequency-capping.js`을(를) 열고 캠페인에 사용된 채널 구성과 일치하도록 표면 속성을 업데이트합니다.
+`public\scripts`에 있는 `frequency-capping.js`을(를) 열고 캠페인에 사용된 채널 구성과 일치하도록 surfaces 속성을 업데이트하세요
 
-## 노드 js 서버 시작
+## Node.js 서버 시작
 
-`c:\frequency-capping` 폴더로 이동합니다. `node server.js` 명령을 실행하여 포트 3000에서 노드 js 서버를 시작합니다.
+`c:\frequency-capping` 폴더로 이동하세요. `node server.js` 명령을 실행하여 포트 3000에서 Node.js 서버를 시작하세요.
 
 
 ## Adobe Experience Platform 태그 속성 업데이트
 
-텍스트 편집기의 `public` 폴더에 있는 `frequency-capping.html` 파일을 열고 스크립트 태그를 이 자습서의 이전 단계에서 만든 Adobe Experience Platform 태그 속성의 스크립트 태그로 바꿉니다. 파일을 저장해야 합니다.
+`public` 폴더에 있는 `frequency-capping.html` 파일을 텍스트 편집기에서 열고, 스크립트 태그를 이 튜토리얼의 이전 단계에서 만든 Adobe Experience Platform 태그 속성의 스크립트 태그로 바꾸세요. 파일을 반드시 저장하세요.
 
 ```
 <script src="https://assets.adobedtm.com/AEM_TAGS/launch-ENabcd1234.min.js" async></script>
@@ -81,13 +81,13 @@ Node.js가 설치되어 있지 않으면 다운로드한 후 [여기에서 설�
 
 ## 오퍼와 상호 작용
 
-* 즐겨찾는 브라우저에서 [웹 페이지](http://localhost:3000)을(를) 엽니다.
+* 선호하는 브라우저에서 [웹 페이지](http://localhost:3000)를 여세요.
 * 오퍼와 상호 작용
 * 페이지 새로 고침
-* 빈도 제한 규칙에 따라 새 오퍼가 표시됩니다
+* 빈도 상한 설정 규칙에 따라 새 오퍼가 표시될 것입니다.
 
 ## 보고서 보기
 
 * Journey Optimizer에 로그인
-* 여정 관리 ->캠페인으로 이동합니다.
-* 캠페인을 클릭한 다음 보고서 메뉴에서 적절한 보고서를 선택합니다.
+* 여정 관리 -> 캠페인으로 이동하세요.
+* 캠페인을 클릭한 다음 보고서 메뉴에서 적절한 보고서를 선택하세요.

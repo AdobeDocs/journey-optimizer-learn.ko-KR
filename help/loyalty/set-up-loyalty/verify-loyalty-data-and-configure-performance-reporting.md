@@ -1,6 +1,6 @@
 ---
-title: 충성도 데이터 확인 및 성능 보고 구성
-description: 충성도 프로필 및 이벤트 데이터 수집 테스트, 데이터 세트 및 통합 고객 프로필 확인 및 충성도 성능 설정 구성 방법을 알아봅니다.
+title: 충성도 데이터 확인 및 성과 보고 구성
+description: 충성도 프로필 및 이벤트 데이터 수집을 테스트하고, 데이터 세트와 통합 고객 프로필을 확인하며, 충성도 성과 설정을 구성하는 방법을 알아보세요.
 role: Admin, Developer
 level: Beginner
 doc-type: Feature Video
@@ -25,13 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: c6d18e0a5cc1f80affb52852be6d7fcc6c832fe1
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '72'
-ht-degree: 0%
+ht-degree: 100%
 ---
 
-# 충성도 데이터 확인 및 성능 보고 구성
+# 충성도 데이터 확인 및 성과 보고 구성
 
-샘플 충성도 프로필 및 이벤트 데이터를 Adobe Experience Platform으로 보내고, 데이터 세트 및 통합 고객 프로필에 표시되는지 확인한 다음, 데이터 세트를 선택하고 충성도 성능 설정에서 KPI의 우선 순위를 정하는 방법을 알아봅니다.
+샘플 충성도 프로필 및 이벤트 데이터를 Adobe Experience Platform으로 전송하고, 해당 데이터가 데이터 세트와 통합 고객 프로필에 표시되는지 확인한 다음, 충성도 성과 설정에서 데이터 세트를 선택하고 KPI의 우선순위를 지정하는 방법을 알아보세요.
 
->[!VIDEO](https://video.tv.adobe.com/v/3504125/?captions=kor&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3504119/?learn=on)

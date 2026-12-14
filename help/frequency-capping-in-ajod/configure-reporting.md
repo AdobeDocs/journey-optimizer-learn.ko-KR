@@ -1,6 +1,6 @@
 ---
 title: 보고 데이터 소스 설정
-description: 이 단계에는 오퍼 노출 횟수 및 클릭 상호 작용에 대한 보고를 활성화하기 위해 Adobe Experience Platform에서 필요한 데이터 소스를 구성하는 작업이 포함되어 있습니다. 이러한 이벤트를 캡처하는 데 사용되는 데이터 세트는 보고 기능을 지원하기 위해 웹 세부 정보 필드 그룹을 포함하는 스키마를 기반으로 해야 합니다.
+description: 이 단계에서는 오퍼 노출 및 클릭 상호 작용에 대한 보고를 활성화하기 위해 Adobe Experience Platform에서 필요한 데이터 소스를 구성합니다. 이러한 이벤트를 캡처하는 데 사용되는 데이터 세트는 보고 기능을 지원하기 위해 웹 세부 정보 필드 그룹이 포함된 스키마를 기반으로 해야 합니다.
 feature: Decisioning
 role: User
 level: Beginner
@@ -25,15 +25,15 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '94'
-ht-degree: 0%
+ht-degree: 100%
 ---
 # 보고 데이터 소스 설정
 
-Adobe Journey Optimizer Offer Decisioning에 대한 보고 설정을 시작하려면
+Adobe Journey Optimizer 오퍼 결정에 대한 보고 설정을 시작하려면
 
-- _&#x200B;**Journey Optimizer**&#x200B;_&#x200B;에 로그인
+- _**Journey Optimizer**_&#x200B;에 로그인하세요.
 
-- _&#x200B;**관리 ->구성 ->보고 ->관리 ->데이터 세트 추가**&#x200B;_(으)로 이동
-- 오퍼 노출을 저장하고 이전 자습서에서 생성된 이벤트를 클릭하는 _&#x200B;**날씨 스키마 데이터 세트**&#x200B;_&#x200B;를 선택하십시오.
+- _**관리->구성->보고->관리->데이터 세트 추가**_&#x200B;로 이동하세요.
+- 이전 튜토리얼에서 생성된 오퍼 노출 및 클릭 이벤트를 저장하는 _**Weather-schema-dataset**_&#x200B;을 선택하세요.
