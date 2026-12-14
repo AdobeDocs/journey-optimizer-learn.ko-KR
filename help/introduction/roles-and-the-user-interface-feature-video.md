@@ -1,6 +1,6 @@
 ---
 title: 역할 및 사용자 인터페이스
-description: 첫 번째 사용 사례를 빌드하기 전에 Adobe Journey Optimizer을 탐색하고, 사용자 역할을 이해하고, 작업 공간에 대한 도구 및 설정을 찾는 방법에 대해 알아봅니다.
+description: 첫 번째 사용 사례를 만들기 전에 Adobe Journey Optimizer를 탐색하고, 사용자 역할을 이해하고, 작업 영역에 필요한 도구와 설정을 찾는 방법을 알아보세요.
 feature: Get Started, Access Management
 topic: Administration
 role: Admin, Developer, User
@@ -24,13 +24,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: 71ab3fccd68cf11ccc392533220ce455e302fb66
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '74'
-ht-degree: 0%
+ht-degree: 100%
 ---
 
 # 역할 및 사용자 인터페이스
 
-Adobe Journey Optimizer을 탐색하고, 4가지 주요 사용자 역할을 이해하고, 역할과 관련된 도구 및 설정을 찾는 방법에 대해 알아봅니다. 첫 번째 사용 사례를 빌드하기 전에 조직, 샌드박스 및 권한이 작업 영역을 형성하는 방법을 알아봅니다.
+Adobe Journey Optimizer를 탐색하고, 네 가지 주요 사용자 역할을 이해하고, 자신의 역할에 맞는 도구와 설정을 찾는 방법을 알아보세요. 첫 번째 사용 사례를 만들기 전에 조직, 샌드박스 및 권한에 따라 작업 영역이 어떻게 구성되는지 알아보세요.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3508512?captions=kor&learn=on){transcript=true}

@@ -1,6 +1,6 @@
 ---
-title: 충성도 문제를 위한 작업 만들기
-description: 자격 규칙, 제외 및 재사용 가능한 작업 템플릿을 포함하여 구매, 지출 및 사용자 지정 이벤트 활동을 사용하여 충성도 챌린지 작업을 만들고 구성하는 방법에 대해 알아봅니다.
+title: 충성도 챌린지의 작업 만들기
+description: 구매, 지출 및 사용자 정의 이벤트 활동을 사용하여 충성도 챌린지의 작업을 만들고 구성하는 방법을 알아보세요. 여기에는 적격성 규칙, 제외 항목 및 재사용 가능한 작업 템플릿이 포함됩니다.
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -25,15 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 60
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '60'
+ht-degree: 100%
 ---
 
+# 충성도 챌린지의 작업 만들기
 
-# 충성도 문제를 위한 작업 만들기
-
-자격 규칙, 제외 및 재사용 가능한 작업 템플릿을 포함하여 구매, 지출 및 사용자 지정 이벤트 활동을 사용하여 충성도 챌린지 작업을 만들고 구성하는 방법에 대해 알아봅니다.
+구매, 지출 및 사용자 정의 이벤트 활동을 사용하여 충성도 챌린지의 작업을 만들고 구성하는 방법을 알아보세요. 여기에는 적격성 규칙, 제외 항목 및 재사용 가능한 작업 템플릿이 포함됩니다.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3496447/?captions=kor&learn=on&enablevpops)

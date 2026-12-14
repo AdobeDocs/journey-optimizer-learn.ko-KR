@@ -1,6 +1,6 @@
 ---
-title: 사용자 지정 작업을 사용하여 과제 속성으로 콘텐츠 개인화
-description: 사용자 지정 작업으로 과제 데이터를 검색하고 이를 사용하여 각 구성원의 과제 진행 상황 및 보상에 따라 콘텐츠 카드 및 코드 기반 경험을 동적으로 개인화하는 방법에 대해 알아봅니다.
+title: 사용자 정의 액션을 통해 챌린지 속성으로 콘텐츠 개인화
+description: 사용자 정의 액션으로 챌린지 데이터를 가져오고, 이를 사용하여 각 멤버의 챌린지 진행 상황과 보상에 따라 콘텐츠 카드 및 코드 기반 경험을 동적으로 개인화하는 방법을 알아보세요.
 role: User
 level: Experienced
 doc-type: Feature Video
@@ -32,15 +32,13 @@ topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
 source-git-commit: b812dd2c5228314771c572a184ae396aa400d524
-workflow-type: tm+mt
-source-wordcount: 76
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '76'
+ht-degree: 100%
 ---
 
+# 사용자 정의 액션을 통해 챌린지 속성으로 콘텐츠 개인화
 
-# 사용자 지정 작업을 사용하여 과제 속성으로 콘텐츠 개인화
-
-사용자 지정 작업으로 과제 데이터를 검색하고 이를 사용하여 각 구성원의 과제 진행 상황 및 보상에 따라 콘텐츠 카드 및 코드 기반 경험을 동적으로 개인화하는 방법에 대해 알아봅니다.
+사용자 정의 액션으로 챌린지 데이터를 가져오고, 이를 사용하여 각 멤버의 챌린지 진행 상황과 보상에 따라 콘텐츠 카드 및 코드 기반 경험을 동적으로 개인화하는 방법을 알아보세요.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3503389/?captions=kor&learn=on&enablevpops)

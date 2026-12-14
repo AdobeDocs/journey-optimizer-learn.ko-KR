@@ -1,6 +1,6 @@
 ---
-title: 과제 콘텐츠 카드 작성
-description: 사전 제작된 템플릿, 이미지, 단추 및 앱 구성을 사용하여 챌린지 콘텐츠 카드를 제작하여 충성도 문제를 홍보하고 앱의 참가자 진행률을 표시하는 방법에 대해 알아봅니다.
+title: 챌린지 콘텐츠 카드 만들기
+description: 사전 제작된 템플릿, 이미지, 버튼 및 앱 구성을 사용하여 앱에서 충성도 챌린지를 홍보하고 참가자의 진행 상황을 표시하는 챌린지 콘텐츠 카드를 만드는 방법을 알아보세요.
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -27,15 +27,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 64
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '64'
+ht-degree: 100%
 ---
 
+# 챌린지 콘텐츠 카드 만들기
 
-# 과제 콘텐츠 카드 작성
-
-사전 제작된 템플릿, 이미지, 단추 및 앱 구성을 사용하여 챌린지 콘텐츠 카드를 제작하여 충성도 문제를 홍보하고 앱의 참가자 진행률을 표시하는 방법에 대해 알아봅니다.
+사전 제작된 템플릿, 이미지, 버튼 및 앱 구성을 사용하여 앱에서 충성도 챌린지를 홍보하고 참가자의 진행 상황을 표시하는 챌린지 콘텐츠 카드를 만드는 방법을 알아보세요.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3496534/?captions=kor&learn=on&enablevpops)

@@ -1,6 +1,6 @@
 ---
-title: 충성도 과제 설정
-description: 올바른 과제 유형을 선택하고, 대상과 일정을 구성하고, 참여 규칙을 정의하고, 진행 상황을 추적하고 보상받는 방식을 제어하여 충성도 과제를 설정하는 방법을 알아봅니다.
+title: 충성도 챌린지 설정
+description: 적절한 챌린지 유형을 선택하고, 대상자와 일정을 구성하고, 참여 규칙을 정의하고, 진행 상황을 추적하고 보상하는 방식을 제어하여 충성도 챌린지를 설정하는 방법을 알아보세요.
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -25,15 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 68
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '68'
+ht-degree: 100%
 ---
 
+# 충성도 챌린지 설정
 
-# 충성도 과제 설정
-
-올바른 과제 유형을 선택하고, 대상과 일정을 구성하고, 참여 규칙을 정의하고, 진행 상황을 추적하고 보상받는 방식을 제어하여 충성도 과제를 설정하는 방법을 알아봅니다.
+적절한 챌린지 유형을 선택하고, 대상자와 일정을 구성하고, 참여 규칙을 정의하고, 진행 상황을 추적하고 보상하는 방식을 제어하여 충성도 챌린지를 설정하는 방법을 알아보세요.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3496476/?captions=kor&learn=on&enablevpops)

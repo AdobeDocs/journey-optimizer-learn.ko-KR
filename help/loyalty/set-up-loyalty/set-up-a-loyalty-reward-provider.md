@@ -1,6 +1,6 @@
 ---
-title: 충성도 보상 제공자 설정
-description: 보상 제공자를 설정하는 방법을 알아봅니다.
+title: 충성도 보상 공급자 설정
+description: 보상 공급자를 설정하는 방법을 알아보세요.
 level: Beginner
 doc-type: Feature Video
 duration: 198
@@ -26,15 +26,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 48
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '48'
+ht-degree: 100%
 ---
 
+# 충성도 보상 공급자 설정
 
-# 충성도 보상 제공자 설정
-
-Adobe Journey Optimizer이 외부 보상 시스템을 통해 충성도 보상을 발행할 수 있도록 보상 제공자를 설정하고, 보상 정의를 만들고, 보상 페이로드를 구성하는 방법에 대해 알아봅니다.
+Adobe Journey Optimizer에서 외부 보상 시스템을 통해 충성도 보상을 지급할 수 있도록 보상 공급자를 설정하고, 보상 정의를 만들고, 보상 페이로드를 구성하는 방법을 알아보세요.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3497414/?captions=kor&learn=on&enablevpops)

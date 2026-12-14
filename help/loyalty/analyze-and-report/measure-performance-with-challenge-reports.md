@@ -1,6 +1,6 @@
 ---
-title: 과제 보고서를 통해 과제 성과 측정
-description: 과제 보고서 및 대시보드를 사용하여 충성도 프로그램의 기여도, 완료율 및 매출을 측정합니다.
+title: 챌린지 보고서를 통한 챌린지 성과 측정
+description: 챌린지 보고서와 대시보드를 사용하여 충성도 프로그램의 참여도, 완료율 및 매출을 측정하세요.
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -25,15 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: 6494b51da77e23e184d33e235fd612700b2a801d
-workflow-type: tm+mt
-source-wordcount: 44
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '44'
+ht-degree: 100%
 ---
 
+# 챌린지 보고서를 통한 챌린지 성과 측정
 
-# 과제 보고서를 통해 과제 성과 측정
-
-과제 보고서 및 대시보드를 사용하여 충성도 프로그램의 기여도, 완료율 및 매출을 측정합니다.
+챌린지 보고서와 대시보드를 사용하여 충성도 프로그램의 참여도, 완료율 및 매출을 측정하세요.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3497564/?captions=kor&learn=on&enablevpops)

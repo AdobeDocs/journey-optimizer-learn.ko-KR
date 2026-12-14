@@ -1,6 +1,6 @@
 ---
-title: 코드 기반 경험 채널을 사용하여 과제 콘텐츠 표시
-description: 코드 기반 경험을 사용하여 충성도 문제를 홍보하고, 과제 진행 상황을 표시하며, HTML 또는 JSON을 사용하여 앱 내에 개인화된 콘텐츠를 전달하는 방법을 알아봅니다.
+title: 코드 기반 경험 채널을 사용하여 챌린지 콘텐츠 표시
+description: 코드 기반 경험을 사용하여 충성도 챌린지를 홍보하고, 챌린지 진행 상황을 표시하고, HTML 또는 JSON을 사용하여 앱 내에서 개인화된 콘텐츠를 전달하는 방법을 알아보세요.
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -25,15 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 68
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '68'
+ht-degree: 100%
 ---
 
+# 코드 기반 경험 채널을 사용하여 챌린지 콘텐츠 표시
 
-# 코드 기반 경험 채널을 사용하여 과제 콘텐츠 표시
-
-코드 기반 경험을 사용하여 충성도 문제를 홍보하고, 과제 진행 상황을 표시하며, HTML 또는 JSON을 사용하여 앱 내에 개인화된 콘텐츠를 전달하는 방법을 알아봅니다.
+코드 기반 경험을 사용하여 충성도 챌린지를 홍보하고, 챌린지 진행 상황을 표시하고, HTML 또는 JSON을 사용하여 앱 내에서 개인화된 콘텐츠를 전달하는 방법을 알아보세요.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3497470/?captions=kor&learn=on&enablevpops)

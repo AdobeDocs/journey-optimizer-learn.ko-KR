@@ -1,6 +1,6 @@
 ---
-title: 문제에 대한 라이프사이클 메시지 설정
-description: 충성도 문제의 모든 단계에 대해 멀티채널 메시지를 구성하는 방법에 대해 알아봅니다.
+title: 챌린지 라이프사이클 메시지 설정
+description: 충성도 챌린지의 모든 단계에 대한 멀티채널 메시지를 구성하는 방법을 알아보세요.
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -25,15 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 52
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '52'
+ht-degree: 100%
 ---
 
+# 챌린지 라이프사이클 메시지 설정
 
-# 문제에 대한 라이프사이클 메시지 설정
-
-초대 및 참여 메시지에서 완료 및 보상 알림에 이르기까지 충성도 챌린지의 모든 단계에 대해 멀티채널 메시지를 구성하는 방법에 대해 알아봅니다.
+초대 및 참여 유도 메시지부터 완료 및 보상 알림에 이르기까지 충성도 챌린지의 모든 단계에 대한 멀티채널 메시지를 구성하는 방법을 알아보세요.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3497460/?captions=kor&learn=on&enablevpops)
